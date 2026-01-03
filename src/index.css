@@ -1,0 +1,235 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ========================================
+   Global Styles - VectorShift Inspired
+   ======================================== */
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 
+    'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8fafc;
+}
+
+code {
+  font-family: 'JetBrains Mono', source-code-pro, Menlo, Monaco, Consolas, monospace;
+}
+
+/* ========================================
+   ReactFlow Canvas Styling
+   ======================================== */
+
+/* Canvas background with subtle dot pattern */
+.react-flow__background {
+  background-color: #fafbfc !important;
+}
+
+.react-flow__background pattern circle {
+  fill: #e2e8f0 !important;
+}
+
+/* Smooth, elegant connection lines */
+.react-flow__edge-path {
+  stroke: #a78bfa !important;
+  stroke-width: 2px;
+  transition: all 0.2s ease;
+}
+
+.react-flow__edge:hover .react-flow__edge-path {
+  stroke: #8b5cf6 !important;
+  stroke-width: 2.5px;
+}
+
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: #7c3aed !important;
+  stroke-width: 3px;
+}
+
+/* Connection line while dragging */
+.react-flow__connection-line {
+  stroke: #8b5cf6 !important;
+  stroke-width: 2px;
+  stroke-dasharray: 5, 5;
+}
+
+/* ========================================
+   Node Styling
+   ======================================== */
+
+/* Node selection - subtle purple glow */
+.react-flow__node.selected {
+  outline: none !important;
+  box-shadow: 0 0 0 2px #8b5cf6, 0 4px 20px rgba(139, 92, 246, 0.15) !important;
+  border-radius: 12px;
+}
+
+/* Node hover state */
+.react-flow__node:hover {
+  z-index: 100;
+}
+
+/* ========================================
+   Node Resizer Styling
+   ======================================== */
+
+.react-flow__resize-control {
+  opacity: 0;
+  transition: opacity 0.15s ease !important;
+}
+
+.react-flow__node.selected .react-flow__resize-control {
+  opacity: 1;
+}
+
+.react-flow__resize-control.line {
+  border-color: #8b5cf6 !important;
+  border-width: 2px !important;
+}
+
+.react-flow__resize-control.handle {
+  width: 10px !important;
+  height: 10px !important;
+  background: #8b5cf6 !important;
+  border: 2px solid white !important;
+  border-radius: 3px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2) !important;
+}
+
+.react-flow__resize-control.handle:hover {
+  transform: scale(1.2);
+  box-shadow: 0 2px 8px rgba(139, 92, 246, 0.4) !important;
+}
+
+/* ========================================
+   Handle Styling - Clean & Minimal
+   ======================================== */
+
+.react-flow__handle {
+  width: 10px !important;
+  height: 10px !important;
+  background: #8b5cf6 !important;
+  border: 2px solid white !important;
+  border-radius: 50% !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+  transition: all 0.15s ease !important;
+}
+
+.react-flow__handle:hover {
+  transform: scale(1.3);
+  box-shadow: 0 2px 8px rgba(139, 92, 246, 0.4) !important;
+}
+
+.react-flow__handle-left {
+  left: -5px !important;
+}
+
+.react-flow__handle-right {
+  right: -5px !important;
+}
+
+/* ========================================
+   Controls & MiniMap
+   ======================================== */
+
+.react-flow__controls {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+  border-radius: 8px !important;
+  border: 1px solid #e2e8f0 !important;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  background: white !important;
+  border: none !important;
+  border-bottom: 1px solid #f1f5f9 !important;
+  width: 28px !important;
+  height: 28px !important;
+}
+
+.react-flow__controls-button:hover {
+  background: #f8fafc !important;
+}
+
+.react-flow__controls-button svg {
+  fill: #64748b !important;
+}
+
+.react-flow__minimap {
+  background: white !important;
+  border-radius: 8px !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* ========================================
+   Custom Scrollbar
+   ======================================== */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* ========================================
+   Utility Classes
+   ======================================== */
+
+/* Focus ring utility */
+.focus-ring {
+  @apply focus:outline-none focus:ring-2 focus:ring-vs-purple-500 focus:ring-offset-1;
+}
+
+/* Smooth transitions */
+.transition-smooth {
+  @apply transition-all duration-200 ease-in-out;
+}
+
+/* Card shadow */
+.shadow-card {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.shadow-card-hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+/* ========================================
+   Animation Keyframes
+   ======================================== */
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.2s ease-out;
+}

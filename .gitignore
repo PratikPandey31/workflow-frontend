@@ -1,0 +1,71 @@
+
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Node modules
+/node_modules/
+
+# Package manager files
+/.pnp
+.pnp.js
+.pnp.cjs
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+/coverage/
+.nyc_output/
+
+# Production / build outputs
+/build/
+/dist/
+/out/
+/public/build/
+
+# Cache
+.cache/
+.parcel-cache/
+.next/
+.vite/
+
+# Environment variables
+.env
+.env.*.local
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE/project files
+*.iml
+
+# Misc
+.eslintcache
+.turbo/
+.vercel/
+.firebase/
+.history/
+coverage-report/
+*.tgz
+*.seed
+*.pid
+*.pid.lock
+*.tsbuildinfo
+
+# Yarn Plug'n'Play
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/patches
